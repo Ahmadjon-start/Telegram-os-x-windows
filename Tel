@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зеркашии Telegram</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #1f2a3a 0%, #0d1824 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 2rem;
+            padding: 3rem 2.5rem;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.8);
+        }
+        .logo {
+            width: 90px;
+            height: 90px;
+            background: #27a5e7;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 3rem;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 8px 30px rgba(39, 165, 231, 0.4);
+        }
+        h1 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        .sub {
+            color: #94a3b8;
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+        .download-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 1rem 1.5rem;
+            border-radius: 1rem;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255, 255, 255, 0.06);
+            color: white;
+        }
+        .btn:hover {
+            transform: scale(1.02);
+            background: rgba(255, 255, 255, 0.12);
+            border-color: #27a5e7;
+        }
+        .btn-windows { background: #2b313b; }
+        .btn-windows:hover { background: #3a424f; }
+        .btn-mac { background: #2b313b; }
+        .btn-mac:hover { background: #3a424f; }
+        .btn span { font-size: 1.5rem; }
+        .footnote {
+            margin-top: 2rem;
+            color: #64748b;
+            font-size: 0.8rem;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding-top: 1.5rem;
+        }
+        .footnote a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+        .footnote a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- Лого -->
+        <div class="logo">📨</div>
+        <h1>Telegram Desktop</h1>
+        <p class="sub">Версияи расмӣ барои компютер</p>
+
+        <div class="download-grid">
+            <!-- Тугмача барои Windows -->
+            <a href="https://desktop.telegram.org/dl/win64" class="btn btn-windows" target="_blank">
+                <span>🪟</span> Зеркашӣ барои Windows 64-bit
+            </a>
+
+            <!-- Тугмача барои macOS -->
+            <a href="https://desktop.telegram.org/dl/mac" class="btn btn-mac" target="_blank">
+                <span>🍎</span> Зеркашӣ барои macOS
+            </a>
+
+            <!-- Тугмача барои версияи портативӣ (ихтиёрӣ) -->
+            <a href="https://desktop.telegram.org/dl/win64_portable" class="btn" target="_blank" style="background: rgba(39,165,231,0.15); border-color: rgba(39,165,231,0.3);">
+                <span>💾</span> Версияи портативӣ (бе насб)
+            </a>
+        </div>
+
+        <div class="footnote">
+            📌 Ҳамаи истинодҳо ба вебсайти расмии <a href="https://desktop.telegram.org" target="_blank">desktop.telegram.org</a> мераванд.<br>
+            Барои Linux — насб тавассути Flatpak / Snap.
+        </div>
+    </div>
+</body>
+</html>
